@@ -225,4 +225,4 @@ The evaluation layer was the most instructive part. Groundedness scoring — che
 
 ---
 
-*Built by Ben Roshan D as part of the GenAI Project portfolio (Project 2 of 5).*
+*Built by Ben Roshan D.*
