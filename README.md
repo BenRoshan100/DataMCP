@@ -2,9 +2,6 @@
 
 > Natural language interface to ecommerce order data, built on Model Context Protocol (MCP).
 
-**[Live Demo](#) | [Blog Case Study](#)**
-
-![Demo GIF placeholder](docs/demo.gif)
 
 ---
 
